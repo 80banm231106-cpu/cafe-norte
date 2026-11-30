@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Norte | Productos y Pedidos</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- SDK Oficial de PayPal (Modo Sandbox para pruebas) -->
+  <script src="https://www.paypal.com/sdk/js?client-id=sb&currency=MXN"></script>
+</head>
+<body class="fondo-app">
+
+  <!-- MENÚ DE NAVEGACIÓN PRINCIPAL -->
+  <header class="navbar">
+    <div class="navbar-marca">Café Norte</div>
+    <nav class="navbar-enlaces">
+      <a href="inicio.html">Inicio</a>
+      <a href="busqueda.html">Búsqueda</a>
+      <a href="productos.html" class="activo">Productos</a>
+      <a href="acerca.html">Acerca de</a>
+      <button id="btn-cerrar-sesion" class="btn-salir">Cerrar Sesión</button>
+    </nav>
+  </header>
+
+  <main class="contenedor-principal">
+
+    <section class="tarjeta-seccion">
+      <h1>Catálogo de Bebidas y Productos</h1>
+      <p class="texto-intro">
+        Selecciona cualquiera de nuestras bebidas de especialidad o productos preparados y realiza tu pago en línea 
+        de forma segura mediante nuestra pasarela integrada con PayPal.
+      </p>
+    </section>
+
+    <!-- CATÁLOGO DE PRODUCTOS (Mínimo 3 requeridos, incluimos 4) -->
+    <section id="grid-productos" class="grid-productos">
+      <!-- Se renderiza dinámicamente desde productos.js -->
+    </section>
+
+    <!-- ÁREA DE PROCESAMIENTO DE PAGO -->
+    <section id="seccion-pago" class="tarjeta-seccion oculto">
+      <h2>Finalizar Compra</h2>
+      <div class="resumen-compra">
+        <div>
+          <p class="etiqueta-resumen">Producto seleccionado:</p>
+          <h3 id="pago-nombre-producto">--</h3>
+          <p id="pago-desc-producto" class="texto-secundario">--</p>
+        </div>
+        <div class="precio-resumen">
+          <span class="etiqueta-resumen">Total a pagar:</span>
+          <strong id="pago-precio-producto">$0.00 MXN</strong>
+        </div>
+      </div>
+
+      <!-- Contenedor donde se renderiza el botón de la API de PayPal -->
+      <div id="paypal-button-container" class="contenedor-paypal"></div>
+      
+      <button id="btn-cancelar-pago" class="btn-secundario">Cancelar selección</button>
+    </section>
+
+    <!-- COMPROBANTE DIGITAL DE PAGO -->
+    <section id="seccion-comprobante" class="tarjeta-seccion comprobante-exito oculto">
+      <h2>Comprobante de Pago Aprobado</h2>
+      <p>Tu transacción ha sido procesada y registrada en nuestro sistema.</p>
+      <div class="detalles-folio">
+        <p><strong>Folio de operación:</strong> <span id="comp-folio">--</span></p>
+        <p><strong>Cliente:</strong> <span id="comp-cliente">--</span></p>
+        <p><strong>Producto adquirido:</strong> <span id="comp-producto">--</span></p>
+        <p><strong>Monto pagado:</strong> <span id="comp-monto">--</span></p>
+        <p><strong>Estado:</strong> Aprobado (PayPal API)</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script type="module" src="js/productos.js"></script>
+</body>
+</html>

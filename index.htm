@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Norte | Acceso</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="fondo-login">
+
+  <div class="tarjeta-auth">
+    <div class="logo-header">
+      <h1> Café Norte</h1>
+      <p class="eslogan">El clima cambia, tu café perfecto siempre está listo.</p>
+    </div>
+
+    <div id="mensaje-alerta" class="alerta"></div>
+
+    <!-- FORMULARIO INICIO DE SESIÓN -->
+    <form id="form-login">
+      <h2>Iniciar Sesión</h2>
+      <div class="grupo-input">
+        <label for="login-email">Correo electrónico</label>
+        <input type="email" id="login-email" placeholder="cliente@ejemplo.com" required>
+      </div>
+      <div class="grupo-input">
+        <label for="login-password">Contraseña</label>
+        <input type="password" id="login-password" placeholder="••••••" required>
+      </div>
+      <button type="submit" class="btn-primario">Entrar</button>
+      <p class="cambio-form">
+        ¿Aún no tienes cuenta? <a href="#" id="btn-mostrar-registro">Regístrate aquí</a>
+      </p>
+    </form>
+
+    <!-- FORMULARIO REGISTRO -->
+    <form id="form-registro" class="oculto">
+      <h2>Crear Cuenta</h2>
+      <div class="grupo-input">
+        <label for="reg-nombre">Nombre completo</label>
+        <input type="text" id="reg-nombre" placeholder="Ej. Alex Martínez" required>
+      </div>
+      <div class="grupo-input">
+        <label for="reg-email">Correo electrónico</label>
+        <input type="email" id="reg-email" placeholder="cliente@ejemplo.com" required>
+      </div>
+      <div class="grupo-input">
+        <label for="reg-password">Contraseña (mínimo 6 caracteres)</label>
+        <input type="password" id="reg-password" placeholder="••••••" required>
+      </div>
+      <button type="submit" class="btn-primario">Registrarme</button>
+      <p class="cambio-form">
+        ¿Ya tienes cuenta? <a href="#" id="btn-mostrar-login">Inicia sesión</a>
+      </p>
+    </form>
+  </div>
+
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>

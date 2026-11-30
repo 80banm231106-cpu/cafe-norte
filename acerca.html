@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Norte | Acerca de Nosotros</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body class="fondo-app">
+
+  <!-- MENÚ DE NAVEGACIÓN PRINCIPAL -->
+  <header class="navbar">
+    <div class="navbar-marca">Café Norte</div>
+    <nav class="navbar-enlaces">
+      <a href="inicio.html">Inicio</a>
+      <a href="busqueda.html">Búsqueda</a>
+      <a href="productos.html">Productos</a>
+      <a href="acerca.html" class="activo">Acerca de</a>
+      <button id="btn-cerrar-sesion" class="btn-salir">Cerrar Sesión</button>
+    </nav>
+  </header>
+
+  <main class="contenedor-principal">
+
+    <!-- IDENTIDAD Y DESCRIPCIÓN GENERAL -->
+    <section class="tarjeta-seccion">
+      <h1>Acerca de Café Norte</h1>
+      <p class="eslogan-institucional">"El clima cambia, tu café perfecto siempre está listo."</p>
+      <p class="texto-intro">
+        Café Norte es una cafetería especializada en la preparación y distribución de bebidas de café artesanal y frappés de autor, 
+        respaldada por una plataforma web híbrida de última generación. Nuestro modelo de negocio fusiona la tradición cafetera con 
+        herramientas digitales avanzadas, permitiendo a los usuarios recibir recomendaciones personalizadas según las condiciones 
+        climáticas en tiempo real de su ubicación. A través de nuestro ecosistema tecnológico, facilitamos la localización de sucursales 
+        cercanas, la compra en línea segura y la gestión inteligente de pedidos, ofreciendo una experiencia rápida, accesible y adaptada 
+        al ritmo diario de estudiantes, profesionistas y amantes del buen café.
+      </p>
+    </section>
+
+    <!-- MISIÓN, VISIÓN Y QUIÉNES SOMOS -->
+    <section class="grid-tres-columnas">
+      <div class="tarjeta-seccion">
+        <h2>¿Quiénes somos?</h2>
+        <p class="texto-detalle">
+          Somos Café Norte, una empresa mexicana nacida de la pasión por el café de especialidad y la innovación tecnológica. 
+          Fundada por un equipo multidisciplinario enfocado en mejorar la experiencia cotidiana del consumidor, combinamos recetas 
+          tradicionales de cafetería y frappés artesanales con soluciones web inteligentes adaptadas al clima y ubicación de cada cliente.
+        </p>
+      </div>
+
+      <div class="tarjeta-seccion">
+        <h2>Misión</h2>
+        <p class="texto-detalle">
+          Brindar bebidas de café y frappés de alta calidad mediante una plataforma digital intuitiva y automatizada, 
+          que adapte nuestras recomendaciones al clima y ubicación de cada cliente para ofrecer una experiencia rápida, personalizada y memorable.
+        </p>
+      </div>
+
+      <div class="tarjeta-seccion">
+        <h2>Visión</h2>
+        <p class="texto-detalle">
+          Consolidarnos en los próximos cinco años como la franquicia de cafeterías líder en innovación tecnológica de la región norte, 
+          destacando por nuestra excelencia operativa, sostenibilidad y por transformar la manera en que las personas descubren y adquieren su bebida ideal.
+        </p>
+      </div>
+    </section>
+
+    <!-- VALORES INSTITUCIONALES Y PROMOCIÓN -->
+    <section class="grid-dos-columnas">
+      <div class="tarjeta-seccion">
+        <h2>Valores Institucionales</h2>
+        <ul class="lista-institucional">
+          <li><strong>Innovación continua:</strong> Integramos herramientas digitales para mejorar cada punto de contacto con el cliente.</li>
+          <li><strong>Calidad artesanal:</strong> Seleccionamos granos de especialidad e insumos frescos para garantizar el mejor sabor.</li>
+          <li><strong>Enfoque al cliente:</strong> Personalizamos nuestras sugerencias según el entorno y preferencias de cada usuario.</li>
+          <li><strong>Transparencia digital:</strong> Protegemos los datos de nuestros usuarios y garantizamos procesos de pago claros y seguros.</li>
+          <li><strong>Agilidad:</strong> Optimizamos nuestros tiempos de preparación y entrega mediante sistemas automatizados.</li>
+        </ul>
+      </div>
+
+      <div class="tarjeta-seccion">
+        <h2>Promoción Vigente</h2>
+        <div class="caja-promo" style="margin-top: 10px;">
+          <strong>Alerta de Clima Café Norte</strong><br><br>
+          Si al ingresar a nuestra plataforma web la temperatura de tu ubicación supera los 28 °C, obtén automáticamente un 
+          <strong>20% de descuento en cualquier Frappé de la casa</strong> al realizar tu pago en línea. Y si el termómetro marca 
+          menos de 15 °C, disfruta de un <strong>2x1 en Café Americano o Capuchino caliente</strong> presentando tu comprobante digital en sucursal.
+        </div>
+        <h3 style="font-size: 16px; color: var(--cafe-oscuro); margin-top: 18px; margin-bottom: 8px;">¿Necesitas más información?</h3>
+        <p class="texto-detalle">
+          ¿Quieres conocer más sobre nuestros paquetes corporativos, promociones por clima o ubicaciones? 
+          Contáctanos hoy mismo para recibir atención personalizada y descubrir tu próxima bebida favorita.
+        </p>
+      </div>
+    </section>
+
+    <!-- SERVICIOS TECNOLÓGICOS OFRECIDOS -->
+    <section class="tarjeta-seccion">
+      <h2>Servicios Tecnológicos</h2>
+      <div class="grid-servicios">
+        
+        <div class="tarjeta-servicio">
+          <h3>1. Motor de Recomendación Climática Inteligente</h3>
+          <p>Sistema automatizado integrado en nuestra plataforma web que consulta sensores meteorológicos en tiempo real según la ubicación del usuario para sugerir bebidas calientes o frappés refrescantes.</p>
+          <ul>
+            <li>Detección automática de coordenadas mediante geolocalización.</li>
+            <li>Consulta de temperatura y estado del tiempo vía API meteorológica.</li>
+            <li>Filtrado dinámico del menú según rangos térmicos.</li>
+            <li>Despliegue visual de alertas y sugerencias personalizadas en pantalla.</li>
+          </ul>
+        </div>
+
+        <div class="tarjeta-servicio">
+          <h3>2. Localizador Interactivo de Sucursales</h3>
+          <p>Herramienta cartográfica digital que permite visualizar la posición exacta del usuario en un mapa interactivo, trazar rutas hacia nuestras cafeterías e identificar puntos de referencia cercanos.</p>
+          <ul>
+            <li>Renderizado de mapas interactivos en tiempo real.</li>
+            <li>Búsqueda automatizada de puntos de interés cercanos.</li>
+            <li>Cálculo de distancias aproximadas entre el usuario y la sucursal.</li>
+            <li>Visualización de marcadores informativos con datos de acceso.</li>
+          </ul>
+        </div>
+
+        <div class="tarjeta-servicio">
+          <h3>3. Plataforma de Comercio Electrónico y Pagos</h3>
+          <p>Tienda en línea integrada que permite explorar nuestro catálogo de bebidas y procesar transacciones electrónicas mediante pasarelas encriptadas con generación instantánea de comprobantes.</p>
+          <ul>
+            <li>Gestión visual del catálogo de productos y precios.</li>
+            <li>Procesamiento de pagos mediante pasarela API segura.</li>
+            <li>Validación automática de transacciones aprobadas o rechazadas.</li>
+            <li>Emisión de folio digital de confirmación de compra.</li>
+          </ul>
+        </div>
+
+        <div class="tarjeta-servicio">
+          <h3>4. Portal de Gestión de Cuentas y Fidelización</h3>
+          <p>Sistema de registro y autenticación conectado a nuestra base de datos en la nube que resguarda el perfil de cada cliente para acceder a beneficios desde cualquier dispositivo.</p>
+          <ul>
+            <li>Registro de nuevos clientes en base de datos NoSQL.</li>
+            <li>Autenticación segura mediante validación de credenciales.</li>
+            <li>Administración de sesiones activas en la plataforma.</li>
+            <li>Almacenamiento de historial de compras y preferencias.</li>
+          </ul>
+        </div>
+
+        <div class="tarjeta-servicio">
+          <h3>5. Servicio de Suscripción y Abastecimiento Programado</h3>
+          <p>Modalidad digital diseñada para oficinas y consumidores frecuentes que desean recibir café en grano o insumos de preparación de forma periódica sin interrupciones.</p>
+          <ul>
+            <li>Configuración personalizada de paquetes de café y frecuencias.</li>
+            <li>Programación automatizada de pedidos recurrentes.</li>
+            <li>Notificaciones digitales previas al envío del paquete.</li>
+            <li>Gestión de modificaciones desde el perfil de usuario.</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACTO Y MAPA DE UBICACIÓN MATRIZ -->
+    <section class="grid-dos-columnas">
+      <div class="tarjeta-seccion">
+        <h2>Contacto y Horarios de Atención</h2>
+        <div class="datos-contacto">
+          <p><strong>Dirección Matriz:</strong> Avenida Tecnológico #4520, Colonia Jardines del Norte, C.P. 32618, Ciudad Juárez, Chihuahua.</p>
+          <p><strong>Horario de atención:</strong> Lunes a viernes de 7:00 a.m. a 9:00 p.m. | Sábados y domingos de 8:00 a.m. a 8:00 p.m.</p>
+          <p><strong>Teléfono:</strong> (656) 555-0194</p>
+          <p><strong>Correo electrónico:</strong> contacto@cafenorte-ejemplo.mx</p>
+        </div>
+      </div>
+
+      <div class="tarjeta-seccion" style="padding: 15px;">
+        <div id="mapa-matriz"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script type="module" src="js/acerca.js"></script>
+</body>
+</html>

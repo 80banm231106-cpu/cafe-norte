@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Norte | Búsqueda de Sucursales</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Librería Leaflet CSS para mapas interactivos -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body class="fondo-app">
+
+  <!-- MENÚ DE NAVEGACIÓN PRINCIPAL -->
+  <header class="navbar">
+    <div class="navbar-marca">Café Norte</div>
+    <nav class="navbar-enlaces">
+      <a href="inicio.html">Inicio</a>
+      <a href="busqueda.html" class="activo">Búsqueda</a>
+      <a href="productos.html">Productos</a>
+      <a href="acerca.html">Acerca de</a>
+      <button id="btn-cerrar-sesion" class="btn-salir">Cerrar Sesión</button>
+    </nav>
+  </header>
+
+  <main class="contenedor-principal">
+    
+    <section class="tarjeta-seccion">
+      <h1>Localizador de Sucursales Café Norte</h1>
+      <p class="texto-intro">
+        Encuentra tu sucursal de Café Norte más cercana en Ciudad Juárez. El sistema detecta tu posición actual, 
+        calcula la distancia hacia nuestros puntos de venta y muestra puntos de referencia cercanos mediante servicios de geolocalización.
+      </p>
+      <div id="mensaje-mapa" class="estado-carga" style="margin-top: 10px;">Obteniendo ubicación y cargando mapa interactivo...</div>
+    </section>
+
+    <!-- CONTENEDOR DIVIDIDO: LISTA DE SUCURSALES Y MAPA -->
+    <section class="grid-busqueda">
+      
+      <!-- Panel Izquierdo: Sucursales de Café Norte -->
+      <div class="tarjeta-seccion panel-sucursales">
+        <h2>Nuestras Sucursales</h2>
+        <div id="lista-sucursales" class="lista-tarjetas-sucursal">
+          <!-- Se llena dinámicamente con JS -->
+        </div>
+
+        <h2 style="margin-top: 25px;">Puntos de Referencia Cercanos (Places)</h2>
+        <p class="texto-secundario" style="font-size: 13px; margin-bottom: 10px;">
+          Establecimientos y sitios de interés alrededor de tu zona actual:
+        </p>
+        <ul id="lista-places" class="lista-places">
+          <li>Buscando lugares cercanos...</li>
+        </ul>
+      </div>
+
+      <!-- Panel Derecho: Mapa Interactivo -->
+      <div class="tarjeta-seccion panel-mapa">
+        <div id="mapa-sucursales"></div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Librería Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script type="module" src="js/busqueda.js"></script>
+</body>
+</html>

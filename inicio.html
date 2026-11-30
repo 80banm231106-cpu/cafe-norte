@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Norte | Inicio</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="fondo-app">
+
+  <!-- MENÚ DE NAVEGACIÓN PRINCIPAL -->
+  <header class="navbar">
+    <div class="navbar-marca">Café Norte</div>
+    <nav class="navbar-enlaces">
+      <a href="inicio.html" class="activo">Inicio</a>
+      <a href="busqueda.html">Búsqueda</a>
+      <a href="productos.html">Productos</a>
+      <a href="acerca.html">Acerca de</a>
+      <button id="btn-cerrar-sesion" class="btn-salir">Cerrar Sesión</button>
+    </nav>
+  </header>
+
+  <main class="contenedor-principal">
+    
+    <!-- SECCIÓN DE BIENVENIDA -->
+    <section class="tarjeta-seccion">
+      <h1 id="saludo-usuario">Bienvenido a Café Norte</h1>
+      <p class="texto-intro">
+        Bienvenido a Café Norte, el punto de encuentro donde la tecnología y el sabor se fusionan. 
+        Permítenos conocer tu ubicación y el clima actual de tu zona para recomendarte la bebida perfecta, 
+        ya sea un café caliente recién preparado o un frappé refrescante listo para acompañarte en tu día.
+      </p>
+    </section>
+
+    <!-- SECCIÓN DE GEOLOCALIZACIÓN Y CLIMA (OPENWEATHER) -->
+    <section class="grid-dos-columnas">
+      
+      <!-- Tarjeta del Clima Actual -->
+      <div class="tarjeta-seccion tarjeta-clima">
+        <h2>Condiciones Climáticas en tu Ubicación</h2>
+        <div id="estado-clima" class="estado-carga">Solicitando permisos de ubicación...</div>
+        
+        <div id="datos-clima" class="oculto">
+          <div class="clima-encabezado">
+            <img id="icono-clima" src="" alt="Icono del clima">
+            <div>
+              <span id="temperatura" class="temp-grande">-- °C</span>
+              <p id="descripcion-clima" class="desc-clima">--</p>
+            </div>
+          </div>
+          <div class="clima-detalles">
+            <p><strong>Ciudad detectada:</strong> <span id="ciudad-nombre">--</span></p>
+            <p><strong>Sensación térmica:</strong> <span id="sensacion-termica">-- °C</span></p>
+            <p><strong>Humedad relativa:</strong> <span id="humedad">-- %</span></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tarjeta de Recomendación Inteligente -->
+      <div class="tarjeta-seccion tarjeta-recomendacion">
+        <h2>Recomendación del Día</h2>
+        <div id="contenedor-recomendacion">
+          <p class="texto-secundario">Esperando lectura meteorológica para sugerir tu bebida ideal...</p>
+        </div>
+        <a href="productos.html" class="btn-primario btn-inline">Explorar Catálogo</a>
+      </div>
+
+    </section>
+
+    <!-- LLAMADA A LA ACCIÓN -->
+    <section class="tarjeta-seccion banner-cta">
+      <h3>Descubre nuestras sucursales y promociones</h3>
+      <p>
+        ¿Quieres conocer más sobre nuestros paquetes corporativos, promociones por clima o ubicaciones? 
+        Explora nuestro mapa de sucursales o contáctanos hoy mismo para recibir atención personalizada y descubrir tu próxima bebida favorita.
+      </p>
+    </section>
+
+  </main>
+
+  <script type="module" src="js/inicio.js"></script>
+</body>
+</html>
